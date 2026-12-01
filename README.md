@@ -3,7 +3,6 @@
 **React Native Developer** · JavaScript · TypeScript
 
 Computer Engineering graduate building clean, scalable and reliable mobile apps.
-
 - 📱 Building with **React Native, React & TypeScript**
 - 🛠️ Backend with **Node.js, Express, MongoDB & PostgreSQL**
 - ⚡ Interested in **mobile architecture, performance & developer experience**
