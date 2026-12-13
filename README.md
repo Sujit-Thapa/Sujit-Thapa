@@ -9,7 +9,6 @@ Computer Engineering graduate building clean, scalable and reliable mobile apps.
 - 🤝 Open to **freelance work, collaborations & open source**
 ### Tech
 `React Native` · `React` · `TypeScript` · `JavaScript` · `Node.js` · `Express` · `MongoDB` · `PostgreSQL`
-
 ### GitHub
 
 <p align="center">
